@@ -9,7 +9,7 @@
   import isArray from '../../common/isArray';
   import ItemImg from '../../common/ItemImg.svelte';
   import LinkBtn from '../../common/LinkBtn.svelte';
-  import VirtualList from '../../common/VirtualList.svelte';
+  import VirtualScroll from '../../common/VirtualScrollUnified.svelte';
   import confirm from '../../modal/confirm.svelte';
   import calf from '../../support/calf';
   import invStore from './invStore';
@@ -70,7 +70,7 @@
       <div>Items</div>
     </div>
     <div class="vs">
-      <VirtualList {items}>
+      <VirtualScroll {items}>
         {#snippet children({ item })}
           <div class="grid">
             <div class="actionButtons">
@@ -109,7 +109,7 @@
             </div>
           </div>
         {/snippet}
-      </VirtualList>
+      </VirtualScroll>
     </div>
   {/await}
 </div>

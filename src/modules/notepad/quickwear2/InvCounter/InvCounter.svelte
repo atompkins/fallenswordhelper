@@ -2,7 +2,7 @@
   import { get } from 'svelte/store';
   import alpha from '../../../common/alpha';
   import uniq from '../../../common/uniq';
-  import VirtualList from '../../../common/VirtualList.svelte';
+  import VirtualScroll from '../../../common/VirtualScrollUnified.svelte';
   import getValueJSON from '../../../system/getValueJSON';
   import invStore from '../invStore';
   import Caption from './Caption.svelte';
@@ -71,11 +71,11 @@
 
 <div class="wrapper">
   <div class="vs">
-    <VirtualList items={theStuff}>
+    <VirtualScroll items={theStuff}>
       {#snippet children({ item })}
         <item.component data={item.data} />
       {/snippet}
-    </VirtualList>
+    </VirtualScroll>
   </div>
 </div>
 

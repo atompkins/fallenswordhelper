@@ -1,5 +1,5 @@
 <script>
-  import VirtualScrollFiltered from '../../common/VirtualScrollFiltered.svelte';
+  import VirtualScroll from '../../common/VirtualScrollUnified.svelte';
   import daGuildLog from '../../_dataAccess/daGuildLog';
   import sendEvent from '../../analytics/sendEvent';
   import navigateTo from '../../common/navigateTo';
@@ -179,7 +179,7 @@
       {/each}
     {:then}
       <div class="vs">
-        <VirtualScrollFiltered
+        <VirtualScroll
           items={liveLog}
           filter={filterFn}
           {filterKey}
@@ -195,7 +195,7 @@
               {logEntry}
             />
           {/snippet}
-        </VirtualScrollFiltered>
+        </VirtualScroll>
       </div>
     {:catch error}
       {error}

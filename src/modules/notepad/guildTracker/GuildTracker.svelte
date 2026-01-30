@@ -11,7 +11,7 @@
   import isNull from '../../common/isNull';
   import isUndefined from '../../common/isUndefined';
   import keys from '../../common/keys';
-  import VirtualScroll from '../../common/VirtualScroll.svelte';
+  import VirtualScroll from '../../common/VirtualScrollUnified.svelte';
   import { act, cur, gxp, lvl, max, utc, vl } from './indexConstants';
   import { getActivity } from './utils';
 

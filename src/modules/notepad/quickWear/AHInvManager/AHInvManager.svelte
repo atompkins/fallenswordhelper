@@ -1,6 +1,6 @@
 <script>
   import alpha from '../../../common/alpha';
-  import VirtualList from '../../../common/VirtualList.svelte';
+  import VirtualScroll from '../../../common/VirtualScrollUnified.svelte';
   import uniq from '../../../common/uniq';
   import getValueJSON from '../../../system/getValueJSON';
   import Caption from './Caption.svelte';
@@ -69,11 +69,11 @@
 </script>
 
 <div class="vs">
-  <VirtualList items={theStuff}>
+  <VirtualScroll items={theStuff}>
     {#snippet children({ item })}
       <item.component data={item.data} />
     {/snippet}
-  </VirtualList>
+  </VirtualScroll>
 </div>
 
 <style>

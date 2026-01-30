@@ -7,7 +7,7 @@
   import fromEntries from '../../common/fromEntries';
   import ItemImg from '../../common/ItemImg.svelte';
   import LinkBtn from '../../common/LinkBtn.svelte';
-  import VirtualList from '../../common/VirtualList.svelte';
+  import VirtualScroll from '../../common/VirtualScrollUnified.svelte';
   import confirm from '../../modal/confirm.svelte';
   import calf from '../../support/calf';
 
@@ -59,7 +59,7 @@
     <div class="headOne">Actions</div>
     <div>Items</div>
   </div>
-  <VirtualList {items}>
+  <VirtualScroll {items}>
     {#snippet children({ item })}
       <div class="grid">
         <div class="actionButtons">
@@ -98,7 +98,7 @@
         </div>
       </div>
     {/snippet}
-  </VirtualList>
+  </VirtualScroll>
 </div>
 
 <style>
